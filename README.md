@@ -5,7 +5,7 @@
   </a>
 </p>
 
-Most roundups of the [best AEO tracking tools](https://aiclicks.io/blog/best-aeo-tracking-tools) compare dashboards. This repo compares where each tool takes its measurement. Before a page earns anything from an answer engine it has to be crawled, retrieved, written into an answer and clicked. Each of those four steps leaves a different record: a line in your access log, a sub query, a citation, a referral. A tracker that reads one of them cannot tell you at which step a page dropped out.
+Most roundups of the [best AEO tracking tools](https://aiclicks.io/) compare dashboards. This repo compares where each tool takes its measurement. Before a page earns anything from an answer engine it has to be crawled, retrieved, written into an answer and clicked. Each of those four steps leaves a different record: a line in your access log, a sub query, a citation, a referral. A tracker that reads one of them cannot tell you at which step a page dropped out.
 
 Sixteen tools are filed in [tools.yaml](tools.yaml) by the steps they read. Fifteen of them read the answer and three read the crawl, so the repo also ships `aeolog`, a standard library Python package that reads the crawl step from the access logs you already have and joins it to the citation export of whichever tracker you buy.
 
