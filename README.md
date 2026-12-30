@@ -59,21 +59,21 @@ Generated from [tools.yaml](tools.yaml) by [render_table.py](render_table.py). *
 | Tool | Taps | Blind to | How it captures | Engines | Entry price | Entry volume | Developer surface |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [AIclicks](https://aiclicks.io) | fanout, answer, click | crawl | Daily prompt runs on each engine you pick | 3 on Starter, you pick | $59/mo, 3 day trial | 30 prompts, run daily | REST API and MCP server on Pro and Business, CSV export on every plan |
-| [AirOps](https://www.airops.com/) | answer | crawl, fanout, click | Not published | ChatGPT, Gemini, Perplexity, Google AI | Free | 100 prompts, 20k tasks | Bulk workflows, direct CMS publishing |
-| [Cognizo](https://www.cognizo.ai/) | answer, click | crawl, fanout | UI scraping of the rendered answer | 3 of 10 on Core | $149/mo, billed yearly | 50 prompts | API on Enterprise, OpenAI Conversions API for ads |
-| [Promptwatch](https://promptwatch.com/) | crawl, answer | fanout, click | Crawler logs joined to cited pages | 11 platforms | $95/mo | 50 prompts, 6,000 responses | Publishes to Webflow, Framer and WordPress |
-| [Gauge](https://www.withgauge.com/) | answer | crawl, fanout, click | Not published | ChatGPT, Gemini, Perplexity, AI Overviews | Custom | Not stated | Analytics integrations |
-| [Surfer AI Tracker](https://surferseo.com/ai-tracker/) | fanout, answer | crawl, click | Not published | ChatGPT at entry, 5 platforms on Pro | $99/mo | Not stated at entry, 50 prompts on Pro | CMS integration on Pro |
-| [Rank Prompt](https://rankprompt.com) | answer | crawl, fanout, click | Not published | ChatGPT, Gemini, Perplexity | $49/mo | 150 credits | Not stated |
+| [AirOps](https://www.airops.com/) | answer | crawl, fanout, click | Not published | 10+ on Pro | Free | Free start, 75k tasks on Pro | Bulk workflows, direct CMS publishing |
+| [Cognizo](https://www.cognizo.ai/) | answer, click | crawl, fanout | UI scraping of the rendered answer | 5 on Growth | $499/mo, demo only | 150 prompts | API and MCP on every plan, OpenAI Conversions API for ads |
+| [Promptwatch](https://promptwatch.com/) | crawl, answer | fanout, click | Crawler logs joined to cited pages | All supported models | $95/mo | 50 prompts, 6,000 responses | Publishes to Webflow, Framer and WordPress |
+| [Gauge](https://www.withgauge.com/) | answer | crawl, fanout, click | Not published | ChatGPT, AI Mode, Bing Search | $599/mo | 600 prompts, run daily | Analytics integrations |
+| [Surfer AI Tracker](https://surferseo.com/ai-tracker/) | fanout, answer | crawl, click | Not published | ChatGPT, Gemini, AI Overviews and others | $99/mo, billed yearly | 25 prompts weekly, 50 daily on Pro | CMS integration on Pro |
+| [Rank Prompt](https://rankprompt.com) | answer | crawl, fanout, click | Not published | 9 on every plan | $49/mo | 150 credits | REST API, MCP server and webhooks |
 | [Track My Visibility](https://trackmyvisibility.com/) | answer | crawl, fanout, click | Not published | 3 platforms on Discover | $89/mo, $5 one time trial | 50 prompts a day | Not stated |
-| [Qwairy](https://www.qwairy.co/) | crawl, answer | fanout, click | Not published | ChatGPT, Perplexity, Gemini, Claude | $79/mo | Not stated | Not stated |
-| [SE Ranking AI Search Toolkit](https://seranking.com) | answer | crawl, fanout, click | Not published | AI Overviews, Gemini, ChatGPT | $65/mo, some listings say $89 | Scales by keywords | Not stated |
-| [JetOctopus](https://jetoctopus.com/) | crawl | fanout, answer, click | Your server logs, 40+ bots | None, it reads bots and not answers | $349/mo, 7 day trial | Unlimited seats and projects | Logs, crawl and Search Console data joined |
+| [Qwairy](https://www.qwairy.co/) | crawl, answer | fanout, click | Not published | All engines read through the interface | €79/mo | 2,500 credits, unlimited prompts | Not stated |
+| [SE Ranking AI Search Toolkit](https://seranking.com) | answer | crawl, fanout, click | Not published | 5 on the Core plan | $129/mo, Core suite plan | 25 prompts, run daily | Not stated |
+| [JetOctopus](https://jetoctopus.com/) | crawl | fanout, answer, click | Your server logs, 40+ bots | None, it reads bots and not answers | $349/mo, billed yearly | Unlimited seats and projects | Logs, crawl and Search Console data joined |
 | [ProductRank.ai](https://productrank.ai) | answer | crawl, fanout, click | Not published | Several models | Free | Not stated | Not stated |
-| [Gumshoe](https://www.gumshoe.ai) | answer | crawl, fanout, click | Not published | Not stated | $0.10 per conversation | Pay as you go | Not stated |
-| [AI SEO Tracker](https://aiseotracker.com/) | answer | crawl, fanout, click | Not published | ChatGPT, Gemini, Claude, Perplexity, Copilot | $79/mo, 7 day trial | 50 prompts, 250 responses, weekly | Agent skills over MCP for Cursor, Claude Code, Codex |
-| [Scrunch](https://scrunch.com/) | answer | crawl, fanout, click | Not published | ChatGPT only on Explorer | $100/mo | 100 prompts | Agent Experience Platform serves pages to AI agents |
-| [Ahrefs Brand Radar](https://ahrefs.com/brand-radar) | answer | crawl, fanout, click | Shared prompt database | Major models | Free, basic features | Not your own prompt list | Not stated |
+| [Gumshoe](https://www.gumshoe.ai) | answer | crawl, fanout, click | Not published | Not stated | $99/mo, per project | 480 conversations | Not stated |
+| [AI SEO Tracker](https://aiseotracker.com/) | answer | crawl, fanout, click | Not published | ChatGPT, Perplexity, Gemini, Copilot, AI Overviews, Bing AI | $79/mo, or a $49 one time audit | 50 prompts, weekly | Agent skills over MCP for Cursor, Claude Code, Codex |
+| [Scrunch](https://scrunch.com/) | answer | crawl, fanout, click | Not published | 8 on Core, Claude on Enterprise | $250/mo | 125 prompts, 15,000 responses | Agent Experience Platform serves pages to AI agents |
+| [Ahrefs Brand Radar](https://ahrefs.com/brand-radar) | answer | crawl, fanout, click | Shared prompt database | ChatGPT, AI Overviews, AI Mode, Gemini, Perplexity, Claude, Muse Spark, Grok | $199/mo, free preview, custom prompts from $50 | 625 million shared prompts | Not stated |
 <!-- TABLE:END -->
 
 ## Coverage by tap
@@ -100,7 +100,7 @@ python render_table.py --need crawl,answer
 ```
 no single tool covers all of those taps, combine two
 
-Qwairy                         $79/mo                           taps: crawl, answer
+Qwairy                         €79/mo                           taps: crawl, answer
 Promptwatch                    $95/mo                           taps: crawl, answer
 ```
 
@@ -241,45 +241,45 @@ The sample log has four problems planted in it, and each gap type catches one.
 
 ### Crawl and answer
 
-**Promptwatch.** The only tool here whose stated method is the join this repo performs by hand: it logs `GPTBot`, `ClaudeBot` and `PerplexityBot` activity and connects that to which pages get cited, across 11 platforms refreshed daily. A content agent drafts fixes and publishes to Webflow, Framer and WordPress. Essential is $95 for 1 project, 50 prompts and 6,000 responses. Professional at $245 adds Agent Analytics and state and city tracking.
+**Promptwatch.** The only tool here whose stated method is the join this repo performs by hand: it logs `GPTBot`, `ClaudeBot` and `PerplexityBot` activity and connects that to which pages get cited, across every model it supports, refreshed daily. A content agent drafts fixes and publishes to Webflow, Framer and WordPress. Essential is $95 for 1 project, 50 prompts and 6,000 responses. Professional at $245 adds Agent Analytics and state and city tracking.
 
-**Qwairy.** Tracks mentions, citations and rankings across ChatGPT, Perplexity, Gemini and Claude and bundles AI crawler analytics with competitor benchmarking. Listed from $79 a month. No plan breakdown is published, so check prompt limits on the vendor page.
+**Qwairy.** Tracks mentions, citations and rankings across ChatGPT, Perplexity, Gemini and Claude and bundles AI crawler analytics with competitor benchmarking. Starter is €79 a month with 2,500 credits and unlimited prompts, Growth €199 with 10,000 credits and Business €449 with 30,000. A free plan has 120 credits.
 
 ### Crawl only
 
-**JetOctopus.** A technical SEO platform for large sites, and the deepest `crawl` tap on the list. Its log analyzer tracks more than 40 bots from real server logs and shows which pages they visit, skip or fail on. An AI funnel dashboard runs from crawlable to citable, and a rendered versus raw HTML comparison shows the content that agents cannot see. From $349 a month with unlimited seats and projects and a 7 day trial without a card. It does not run prompts, so it never sees an answer.
+**JetOctopus.** A technical SEO platform for large sites, and the deepest `crawl` tap on the list. Its log analyzer tracks more than 40 bots from real server logs and shows which pages they visit, skip or fail on. An AI funnel dashboard runs from crawlable to citable, and a rendered versus raw HTML comparison shows the content that agents cannot see. From $349 a month billed yearly or $459 billed quarterly, with a trial opened after a demo and no card needed. It does not run prompts, so it never sees an answer.
 
 ### Fan out and answer
 
-**Surfer AI Tracker.** AEO tracking inside an SEO and content platform. You can open the stored answers, see the sources behind them and view the fan out sub queries the model used. A Sources dashboard ranks the domains engines cite for your prompts. From $99 a month for ChatGPT. Pro at $182 covers 50 prompts across 5 platforms with 5 seats and CMS integration. Enterprise starts at $999.
+**Surfer AI Tracker.** AEO tracking inside an SEO and content platform. You can open the stored answers, see the sources behind them and view the fan out sub queries the model used. A Sources dashboard ranks the domains engines cite for your prompts. Standard is $99 a month billed yearly with 25 prompts refreshed weekly. Pro at $182 covers 50 prompts refreshed daily.
 
 ### Answer and click
 
-**Cognizo.** Uses UI scraping to capture the rendered answer a real person would see, across more than ten platforms, where an API call alone can return something different. Core is $149 a month billed yearly for 3 platforms and 50 prompts. Growth at $499 adds AI Traffic Analytics, which is its `click` tap, plus ChatGPT Ads with attribution through the OpenAI Conversions API. API access and SSO are Enterprise. Seats are unlimited on every plan.
+**Cognizo.** Uses UI scraping to capture the rendered answer a real person would see, across more than ten platforms, where an API call alone can return something different. The old $149 Core plan is gone. Growth is $499 a month for 5 platforms, 150 prompts and 8 articles, and Pro is $999 for 350 prompts. AI Traffic Analytics is its `click` tap, and ChatGPT Ads attribution runs through the OpenAI Conversions API. API and MCP access come with every plan, all of them sold through a demo.
 
 ### Answer only, with something a developer can plug into
 
-**AirOps.** Ties visibility data at the URL level to bulk content workflows and direct CMS publishing, with Brand Kits and human review as the governance layer. The free plan has 100 prompts and 20k tasks. Pro adds engines, reports and 75k tasks.
+**AirOps.** Ties visibility data at the URL level to bulk content workflows and direct CMS publishing, with Brand Kits and human review as the governance layer. You can start for free, and Pro lists 10+ answer engines and 75,000 tasks without a published price.
 
-**AI SEO Tracker.** Prompt tracking across ChatGPT, Gemini, Claude, Perplexity and Copilot, plus agent skills (Competitor Gap Analysis, Citation Outreach, Brand Voice Audit, Weekly Visibility Brief) that run over MCP inside Cursor, Claude Code, Codex, Windsurf and GitHub Copilot. Basic is $79 for 50 prompts and 250 responses with a weekly refresh. Pro is $199 for 500 prompts and 5,000 responses.
+**AI SEO Tracker.** Prompt tracking across ChatGPT, Gemini, Perplexity, Copilot, AI Overviews and Bing AI, plus agent skills (Competitor Gap Analysis, Citation Outreach, Brand Voice Audit, Weekly Visibility Brief) that run over MCP inside Cursor, Claude Code, Codex, Windsurf and GitHub Copilot. A one time $49 audit runs daily for 7 days. Basic is $79 a month for 50 prompts with a weekly refresh, and Pro is $199 for 500 prompts.
 
-**Scrunch.** Monitoring plus the Agent Experience Platform, which serves a version of your pages built for AI agents. That acts on the `crawl` step without measuring it. Explorer is $100 a month for ChatGPT only, 100 prompts and one license. Growth at $500 opens the other engines with 700 prompts.
+**Scrunch.** Monitoring plus the Agent Experience Platform, which serves a version of your pages built for AI agents. That acts on the `crawl` step without measuring it. Core is $250 a month for 125 prompts and 15,000 responses on eight engines, with a 7 day trial. Agencies start at $500, and Claude is an Enterprise add on.
 
 ### Answer only
 
-**Gauge.** Daily monitoring of hundreds of prompts on ChatGPT, Gemini, Perplexity and AI Overviews with gap analysis and analytics integrations. Pricing is custom and there is no public starter plan.
+**Gauge.** Daily monitoring of 600 prompts on ChatGPT, AI Mode and Bing Search with gap analysis, for $599 a month on Growth. Gemini, Perplexity and AI Overviews need Enterprise, and Claude or Grok run on your own API keys.
 
-**Rank Prompt.** Prompt tracking with schema checks and many brands under one account. Starter is $49 for 150 credits on ChatGPT, Gemini and Perplexity, Pro $89 for 500, Agency $149 for 1,000.
+**Rank Prompt.** Prompt tracking with schema checks and many brands under one account. Every plan reads nine engines. Starter is $49 for 150 credits and one brand, Pro $89 for 500, Agency $149 for 1,000.
 
 **Track My Visibility.** Prompt level mentions, citations and share of voice with page level content suggestions. A $5 one time trial covers 15 prompts on one platform. Discover is $89 for 50 prompts a day on 3 platforms, Growth $219, Pro $429.
 
-**SE Ranking AI Search Toolkit.** AI Overviews, Gemini and ChatGPT tracking beside classic rank tracking, for teams already on the suite. Listings differ, with plans starting at $65 a month on some and $89 on others, so confirm on the vendor page.
+**SE Ranking AI Search Toolkit.** AI visibility tracking beside classic rank tracking, for teams already on the suite. The Core plan at $129 a month now includes 25 daily prompts on five engines, so no separate add on is needed to start.
 
-**Gumshoe.** Reports visibility per buyer persona. Pay as you go at $0.10 per conversation, with custom Enterprise pricing.
+**Gumshoe.** Reports visibility per buyer persona. From $99 a month per project with 480 conversations, then $0.25 for each extra one. The Playbook plan is $299, and one sample audit is free.
 
 **ProductRank.ai.** A free check of how several models rank brands in a category. No schedule and no history, so it is a spot check, not a tracker.
 
-**Ahrefs Brand Radar.** Looks your brand up in a large shared database of AI prompts. It has a free tier for basic features and fits teams already using Ahrefs. You do not choose the prompts, so it answers "are we present" better than "did last week's change work".
+**Ahrefs Brand Radar.** Looks your brand up in a large shared database of AI prompts. A preview is free, the index costs $199 a month or $699 for every model, and it fits teams already using Ahrefs. You do not choose the prompts, so it answers "are we present" better than "did last week's change work".
 
 ## Picking a stack
 
@@ -288,8 +288,8 @@ Count taps before you count engines. Engine coverage is the spec every pricing p
 * **You can read your own access logs.** Buy one answer tracker with an export or an API and run `aeolog` against the logs. That covers `crawl`, `answer` and `click` for the price of the tracker.
 * **You cannot get logs** (managed hosting, a locked down CDN). Pick a tool that brings its own crawl tap. Promptwatch and Qwairy pair it with answers. JetOctopus goes deepest and needs a second tool for answers.
 * **The site is large or built on client side rendering.** Raw request counts stop being enough, because you need rendered versus raw HTML diffs and crawl budget views. That is JetOctopus territory.
-* **You want the data in your own code.** Check the developer surface column first. AIclicks documents a REST API and MCP server from Pro, Cognizo keeps its API for Enterprise, and AI SEO Tracker ships MCP skills.
-* **You only need to know if you show up at all.** ProductRank.ai and the free tier of Ahrefs Brand Radar answer that today, and neither needs setup.
+* **You want the data in your own code.** Check the developer surface column first. AIclicks documents a REST API and MCP server from Pro, Cognizo includes API and MCP access from Growth, and AI SEO Tracker ships MCP skills.
+* **You only need to know if you show up at all.** ProductRank.ai and the free preview of Ahrefs Brand Radar answer that today, and neither needs setup.
 
 ## FAQ
 
@@ -317,7 +317,7 @@ They measure at different taps and sample differently. Two answer trackers run d
 
 Corrections go into [tools.yaml](tools.yaml) and new user agents into [aeolog/agents.py](aeolog/agents.py). Regenerate with `python render_table.py --write` and follow [CONTRIBUTING.md](CONTRIBUTING.md). CI rejects a README whose tables do not match the data.
 
-Prices change often, so confirm on each vendor's page before buying. Vendor review scores were left out on purpose.
+Prices were rechecked on vendor pages on 30 December, heading into 2027. Surfer and SE Ranking showed euros on that visit, so their dollar prices are carried over. Prices change often, so confirm on each vendor's page before buying. Vendor review scores were left out on purpose.
 
 ## License
 
